@@ -51,11 +51,7 @@ env/
 *.sqlite
 *.sqlite3
 
-# Large Data Files (too big for GitHub)
-Backend/Data/Raw/**/*.csv
-Backend/Data/Raw/**/*.parquet
-Backend/Data/Raw/**/*.json
-!Backend/Data/Raw/.gitkeep
+# Note: Large files (.csv, .parquet) are now tracked with Git LFS
 
 # Logs
 *.log
