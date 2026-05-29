@@ -30,9 +30,13 @@ MANIFEST
 
 # Virtual Environment
 venv/
+venv2/
 ENV/
 env/
 .venv
+
+# Frontend dependencies
+nba-frontend/node_modules/
 
 # IDEs
 .idea/
